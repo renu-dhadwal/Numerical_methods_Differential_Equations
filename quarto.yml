@@ -1,0 +1,19 @@
+project:
+  type: book
+
+book:
+  title: "Numerical Methods for PDEs: An Interactive Journey"
+  author: "Renu Dhadwal"
+  chapters:
+    - index.qmd
+    - chapters/level1_history_pdes.qmd
+    - chapters/level2_classification_pdes.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+    css: styles.css
+
+editor: visual
